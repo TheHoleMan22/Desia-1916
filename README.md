@@ -5,7 +5,7 @@ Open this folder as a project in Zed, OpenCode or Antigravity. GitHub Desktop sh
 ## Start a session
 
 1. Choose one task and one editor. Ask the agent to read [AGENTS.md](AGENTS.md) and the task first.
-2. Use Zed's external Codex agent with the existing ChatGPT login, or open this same folder as a new local Antigravity project. Keep the old GIS conversation for reference.
+2. Use Zed Agent or OpenCode with local Ollama `qwen3:8b`. Check the model label before sending. For implementation, open this same folder as a local Antigravity project. Reserve ChatGPT for management and Codex for explicit exceptions. Keep the old GIS conversation for reference.
 3. Review the change in GitHub Desktop. In Zed, open the command palette with Ctrl+Shift+P, run `task: spawn`, and search for Desia. Compile first, then run the isolated build. Commit selected changes after checking the results.
 4. Update the task and hand off what changed, what passed and what still needs a game test. This project has no automatic publish or deployment step.
 
