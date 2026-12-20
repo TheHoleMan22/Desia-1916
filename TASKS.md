@@ -2,11 +2,15 @@
 
 ## Start here
 
+**Interrupted?** Stop the previous writer and any queued retries. In this same project, open OpenCode, choose **Build** and **Ollama qwen3:8b**, and paste the line below. See [the live record](HANDOFF.md) for recovery steps.
+
+> Read AGENTS.md and HANDOFF.md. Resume the active task from the first unverified step. Preserve all existing changes. If idle, report the next ready task.
+
 The director assigns one task at a time. Nothing here launches an agent. Use local Qwen for short reviews, Antigravity for implementation and a player for in-game observations. Leave ChatGPT and Codex out of routine execution.
 
 **Backup coordinator prompt**
 
-> Read AGENTS.md and TASKS.md. Pick the first unblocked task within your assignment. If the game is unavailable, start with P01, E04 or Q01. Name the task, owner, files and pass condition. Use only the relevant section of the linked notes. Keep proposals separate from observed results. Report what passed, what is unknown and what can start next. Leave decisions on canon and spending to the director.
+> Read AGENTS.md, HANDOFF.md and TASKS.md. If a task is active, report its next step first. Otherwise pick the first unblocked task within your assignment. If the game is unavailable, start with P01, E04 or Q01. Name the task, owner, files and pass condition. Use only the relevant section of the linked notes. Keep proposals separate from observed results. Report what passed, what is unknown and what can start next. Leave decisions on canon and spending to the director.
 
 ## First playtest
 

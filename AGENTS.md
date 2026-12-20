@@ -1,6 +1,13 @@
 # Desia 1916 team instructions
 
-Read TASKS.md and the latest director request before making changes. ChatGPT coordinates the work and the director decides canon, priorities and release scope. A listed task is a proposal until assigned.
+Read HANDOFF.md first, then the relevant entry in TASKS.md and the latest director request. ChatGPT coordinates the work and the director decides canon, priorities and release scope. A listed task is a proposal until assigned.
+
+## Surviving an interruption
+
+- Before your first task edit, fill in the live record in HANDOFF.md. Save the assignment, scope, starting Git state and pass condition immediately. Read-only reviewers report to the writer and leave the record alone.
+- Save files and update the record after each meaningful step and before a long operation. Record the next unverified step, ongoing jobs and evidence. Do not wait until the end of the chat.
+- On takeover, follow the recovery steps in HANDOFF.md. Confirm the old writer has stopped. Preserve unfinished edits and verify what actually ran before continuing. If idle, report the next ready assignment.
+- On completion, report the result, log it in TASKS.md if assigned and return the live record to idle. Never put credentials or private chat logs in these files.
 
 ## Who does what
 
