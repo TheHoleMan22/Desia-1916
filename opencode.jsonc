@@ -1,0 +1,69 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "ollama/qwen3:8b",
+  "providers": {
+    "ollama": {
+      "settings": {
+        "baseURL": "http://127.0.0.1:11434/v1"
+      }
+    }
+  },
+  "policies": [
+    {
+      "action": "provider.use",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "action": "provider.use",
+      "resource": "ollama",
+      "effect": "allow"
+    },
+    {
+      "action": "provider.use",
+      "resource": "openrouter",
+      "effect": "allow"
+    }
+  ],
+  "permissions": [
+    {
+      "action": "edit",
+      "resource": "*",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "*",
+      "effect": "ask"
+    }
+  ],
+  "agents": {
+    "desia-free": {
+      "description": "Optional online review through OpenRouter Free. Send only approved material.",
+      "mode": "primary",
+      "model": "openrouter/openrouter/free",
+      "system": "Review only the excerpt supplied in the prompt. Never request credentials. Identify assumptions and test cases.",
+      "permissions": [
+        { "action": "*", "resource": "*", "effect": "deny" }
+      ]
+    },
+    "desia-review": {
+      "description": "Local review of a named Desia 1916 change",
+      "mode": "primary",
+      "model": "ollama/qwen3:8b",
+      "system": "Read AGENTS.md and the requested task only. Give findings by file and risk. Report untested claims.",
+      "permissions": [
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    }
+  }
+}

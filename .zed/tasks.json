@@ -1,0 +1,50 @@
+[
+  {
+    "label": "Desia | Compare source and compile",
+    "command": "powershell.exe -NoProfile -File .\\Test-Desia.ps1",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Desia | Build 1916 in a private temporary folder",
+    "command": "powershell.exe -NoProfile -File .\\Test-Desia.ps1 -Build1916",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Desia | Review changes",
+    "command": "git status --short --branch",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Desia | Open local coding assistant",
+    "command": ".\\OpenCode.cmd",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Desia | Download Qwen 3 8B locally (5.2 GB)",
+    "command": "ollama pull qwen3:8b",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Desia | List downloaded models",
+    "command": "ollama list",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  }
+]

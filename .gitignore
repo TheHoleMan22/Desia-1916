@@ -1,0 +1,20 @@
+# Local output and tools
+*.exe
+*.dll
+*.pdb
+*.log
+*.hoi4
+*.mod
+bin/
+obj/
+build/
+data/
+hoi4_mod/
+node_modules/
+.opencode/
+.env
+.env.*
+*.key
+*.pem
+auth.json
+*.local.*
